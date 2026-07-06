@@ -5,7 +5,7 @@ go 1.26.4
 require (
 	github.com/miekg/dns v1.1.72
 	golang.org/x/net v0.56.0
-	software.sslmate.com/src/go-pkcs12 v0.4.0
+	software.sslmate.com/src/go-pkcs12 v0.7.3
 )
 
 require (
